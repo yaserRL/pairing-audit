@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+data/
+results/
+logs/
+*.parquet
+*.csv
+*.csv.gz
+*.npz
+*.npy
+*.joblib
+*.pt
+*.duckdb
